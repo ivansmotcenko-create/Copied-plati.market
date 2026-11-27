@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SteamMarket — игры из Steam</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="#/" class="logo">
+        <span class="logo-icon">🎮</span>
+        <span>Steam<span class="accent">Market</span></span>
+      </a>
+
+      <form class="search" id="search-form">
+        <input type="text" id="search-input" placeholder="Поиск игр в Steam..." autocomplete="off">
+        <button type="submit" aria-label="Найти">🔍</button>
+      </form>
+
+      <nav class="nav">
+        <a href="#/">Каталог</a>
+        <a href="#/favorites" class="fav-link">
+          ♥ <span id="fav-count" class="badge">0</span>
+        </a>
+      </nav>
+
+      <select id="currency-select" class="currency" title="Валюта">
+        <option value="ru">₽ RUB</option>
+        <option value="us">$ USD</option>
+        <option value="kz">₸ KZT</option>
+        <option value="ua">₴ UAH</option>
+        <option value="de">€ EUR</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="main" class="main"></main>
+
+  <footer class="footer">
+    <p>Данные любезно предоставлены публичным Steam API. Все игры — собственность Valve и их издателей.</p>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
